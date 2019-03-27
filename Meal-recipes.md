@@ -1,5 +1,7 @@
 Due to the way the recipe book in vanilla is set up, I can't yet easily add a recipe book to the cooking table gui. While I work on a new system for this, here's a place you can learn the recipes for currently-included meals.
 
+After crafting a meal, you can put it in the ingredients section of the cooking table and add any Dressing to the meal by putting Dressings in the seasonings section of the table.
+
 ## Noodles
 Required:
 - 3 wheat
