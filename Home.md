@@ -5,4 +5,4 @@ For players:
 
 For pack devs:
 - [Data tags](https://github.com/CottonMC/EpicureanGastronomy/wiki/Data-tags)
-- Effect configuration
+- [Effect configuration](https://github.com/CottonMC/EpicureanGastronomy/wiki/Effect-configuration)
