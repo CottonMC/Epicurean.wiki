@@ -4,5 +4,5 @@ For players:
 - [Meal recipes](https://github.com/CottonMC/EpicureanGastronomy/wiki/Meal-recipes)
 
 For pack devs:
-- Data tags
+- [Data tags](https://github.com/CottonMC/EpicureanGastronomy/wiki/Data-tags)
 - Effect configuration
