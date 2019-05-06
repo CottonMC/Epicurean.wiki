@@ -49,3 +49,29 @@ Optional:
 - Pepper
 - Onion
 - Greens
+
+## Hamburger
+Required:
+- 1 cooked beef
+- 2 bread
+Optional:
+- Tomato
+- Onion
+- Cooked porkchop
+
+## Pancakes
+Required:
+- 1 milk bucket
+- 1 wheat
+Optional:
+- Jelly
+- Super-jelly
+- Butter
+- Sweet berries
+
+## Chicken tenders
+Required:
+- 1 cooked chicken
+- 1 bread
+Optional:
+- Onion
